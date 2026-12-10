@@ -15,7 +15,7 @@
 .btn:active {
     color: green;
     background-color: rgb(223, 190, 23);
-    border: 2px dotted greenyellow;
+    border: 2px dotted rgb(139, 176, 82);
     border-radius: 12px;
     cursor: pointer;
 }
