@@ -1,0 +1,21 @@
+.btn {
+    color: red;
+    background-color: pink;
+    border: 2px solid purple;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    color: black;
+    background-color: rgb(239, 102, 125);
+    border: 2px dashed blue;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.btn:active {
+    color: green;
+    background-color: rgb(223, 190, 23);
+    border: 2px dotted greenyellow;
+    border-radius: 12px;
+    cursor: pointer;
+}
